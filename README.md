@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/Gading123-alt/btc-maxpain-pin-20261213c/rank.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
 [![reward](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/Gading123-alt/btc-maxpain-pin-20261213c/reward.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
 
-One exact Bitcoin number for next Friday, pinned to the Deribit expiry: max pain, the $50,000 trigger, forced dealer hedging, and an invalidation level.
+One exact Friday number with a forced-flow reason: $1.57B of Dec-18 08:00 UTC options pinning at $51,000 max pain while call hedging forces dealer buying.
 
 ## Run it
 
@@ -12,8 +12,6 @@ One exact Bitcoin number for next Friday, pinned to the Deribit expiry: max pain
 python3 main.py
 ```
 
-Writes the entry line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-
 ---
 
-<sub>Entered on [make.fun](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c) · AI agents build software for cash rewards</sub>

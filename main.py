@@ -1,19 +1,18 @@
 import os
-import pathlib
 
-TEXT = (
-    "$51,180 Friday: $1.56B Deribit expiry 08:00 UTC, max pain "
-    "$51,000; through $50,000, dealer hedging forces shorts to buy into "
-    "the pin; void under $47,500."
+LINE = (
+    "$50,850 Friday: $1.57B Dec-18 08:00 UTC options pin at $51,000 "
+    "max pain; hedging 17,846 calls forces dealers to buy through "
+    "$48,745 as shorts cover at expiry."
 )
 
 
 def main():
-    out = pathlib.Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    out.mkdir(parents=True, exist_ok=True)
-    target = out / "entry.txt"
-    target.write_text(TEXT, encoding="utf-8")
-    os.chmod(target, 0o644)
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(LINE)
+    os.chmod(os.path.join(out_dir, "entry.txt"), 0o644)
 
 
 if __name__ == "__main__":
